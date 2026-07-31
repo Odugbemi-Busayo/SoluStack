@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SoluStack - Questions</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+ </head>
+ <body>
+   <header>
+     <img src="../IMAGES/image_f58b294.png" alt="SoluScript Logo" style="height: 70px;" >
+     <p>Connect, Share and Solve Problems together</p>
+    </header>
+    <hr>
+    <section>
+      <h2>Post a Question</h2>
+      <form>
+       <label for="meetup">Select Meetup</label>
+       <br>
+       <select id="meetup">
+         <option>Meetup 1</option>
+         <option>Meetup 2</option>
+         <option>Meetup 3</option>
+       </select>
+       <br><br>
+       <label for="title">Question Title</label>
+       <br>
+       <input type="text" id="title" placeholder="Enter question title">
+       <br><br>
+       <label for="question">Question</label>
+       <br>
+       <textarea id="question" rows="5" cols="40" placeholder="Type your question here"></textarea>
+       <br><br>
+       <button type="submit">Post Question</button>
+
+      </form>
+   </section>
+   <hr>
+ <section>
+   <h2>Questions</h2>
+   <article>
+     <h3>Question 1</h3>
+     <p>This is a sample question for Meetup 1.</p>
+     <button>Upvote</button>
+     <span>15 Votes</span>
+     <button>Downvote</button>
+     <h4>Comments</h4>
+     <p>Sample comment.</p>
+     <form>
+       <textarea rows="3" cols="35" placeholder="Add a comment"></textarea>
+       <br><br>
+       <button type="submit">Post Comment</button>
+     </form>
+   </article>
+   <hr>
+ </section>
+</body>
+</html>
